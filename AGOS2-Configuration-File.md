@@ -4,7 +4,7 @@ Editing the config file with invalid entries can cause things to break. Don't ed
 
 # Location
 
-The configuration file for AGOS 2 can be found at: `YOURKSPINSTALLLOCATION\GameData\iPeer\AGroupOnStage\PluginData\AGroupOnStage`
+The configuration file for AGOS 2 can be found at: `YOURKSPINSTALLLOCATION\GameData\iPeer\AGroupOnStage\PluginData\AGroupOnStage\settings.cfg`
 
 # Entries
 
