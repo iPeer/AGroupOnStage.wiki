@@ -10,7 +10,7 @@ You can report issues either here on GitHub on [AGroupOnStage's issues page](htt
 ***
 
 
-* **Make sure you're running the latest version of AGroupOnStage**. Seriously, if your version is outdated, the issue may have already been fixed.
+* **Make sure you're running the latest version of AGroupOnStage**. Seriously, if your version is outdated, the issue may have already been fixed. You can get the latest release from [here](https://github.com/iPeer/AGroupOnStage/releases/latest).
 
 * **I need logs to be able to do anything at all**. I need to know what AgroupOnStage is doing, what the game is doing and what any other mods you may have installed are doing. It may not seem like it, but logs help MASSIVELY. Reporting an issue without a log will end up with me just asking you for a log, so save us both the time and submit it with the report.
 
