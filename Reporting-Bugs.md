@@ -16,7 +16,7 @@ You can report issues either here on GitHub on [AGroupOnStage's issues page](htt
 
 * * Your KSP log file is located within the `KSP_Data` folder of your Kerbal Space Program installation in a file called `output.log`. Where your KSP installation folder is will depend on your installation method. As an example, if you use Steam the file will be located at `C:\Program Files\Steam\SteamApps\common\Kerbal Space program\KSP_Data` on 32-bit systems or `C:\Program Files (x86)\Steam\SteamApps\common\Kerbal Space program\KSP_Data` on 64-bit.
 
-* * To submit this log you can upload the file to a pastebin website such as pastebin.com, or throw it in your dropbox. I need the entire thing, not just part of it.
+* * To submit this log you can upload the file to a pastebin website such as [pastebin.com](http://pastebin.com), or throw it in your dropbox. I need the entire thing, not just part of it.
 
 * Mods. A lot of people use them, and in all sorts of crazy configurations. Chances are, if you're reporting a bug, you're using at least one :smirk:. It may seem tedious, but supplying a list of mods you have installed can help immensely with tracking down an issue you may be having.
 
