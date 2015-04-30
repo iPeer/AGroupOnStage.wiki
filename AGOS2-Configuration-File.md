@@ -14,3 +14,4 @@ InstantCameraTransitions | Tells AGOS whether to use instant camera transitions 
 wPosX | Used to remember the X position of the AGOS window | 0
 wPosY | Same as above, only for the Y coordinate | 0
 HereBeDragons | Used to tell AGOS if it should display the "here Be Dragons" dialog for experimental releases | True
+LogNodeSaving | Used to tell AGOS whether it should dump module save nodes to the debug log during saving.
