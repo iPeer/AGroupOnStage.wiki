@@ -22,3 +22,8 @@ LockInputsOnGUIOpen | Boolean | Allows AGOS to lock certain parts of the game's 
 SilenceWhenGUIHidden | Boolean | Stops AGOS producing screen messages if the game's GUI is hidden (F2) | True | 2.0.7
 UseStockToolbar | Boolean | Should AGOS use the stock toolbar or Blizzy's? This setting is ignored if Blizzy's toolbar isn't installed | True | 2.0.8
 MaxGroupTimeDelay | Float | Maximum amount of time (in seconds) the user can delay a delayed action group for | 10 | 2.0.8
+AddAGOSKerbals | Boolean | Allow AGOS to automatically recruit Kerbals relating to AGOS in Sandbox and Science saves | False | 2.0.9
+TacosAllDayErrDay | Boolean | Force AGOS to always use the alternate 'shimmyTaco' toolbar buttons | False | 2.0.9
+AGOSGroupsLast | Boolean | Tell AGOS if AGOS's custom groups (Toggle Fine Controls, throttle control, etc.) should be listed AFTER stock groups | False | 2.0.9
+EnableDebugOptions | Boolean | Enabled AGOS' debug options. Here be dragons: This could break your game, use at your own risk. | False | 2.0.9
+DEBUGForceSpecialOccasion | Boolean | [DEBUG OPTION] Force AGOS to fire special occasion code | False | 2.0.9
