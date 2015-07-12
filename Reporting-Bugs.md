@@ -1,20 +1,23 @@
-This page will hopefully give you a rough idea of how to give bug reports for AGroupOnStage. While these guidelines are written for AGroupOnStage, they pretty much apply to any bug report for any KSP mod. Make our lives easier and provide as much information as possible!
+This page will hopefully give you a rough idea of how to give bug reports for my KSP mods. While these guidelines are written for AGroupOnStage, they pretty much apply to any bug report for any of my KSP mods. Make our lives easier and provide as much information as possible!
 
 
 ***
 
 
-You can report issues either here on GitHub on [AGroupOnStage's issues page](https://github.com/iPeer/AGroupOnStage/issues), or [on the forum thread](http://forum.kerbalspaceprogram.com/threads/93259). The issues page will get seen quicker, but I check both regularly.
+You can report issues for the mod which is giving you issues on their GitHub issues page or their respective forum thread:
 
+**AGroupOnStage**: [Forum](http://forum.kerbalspaceprogram.com/threads/93259), [GitHub](https://github.com/iPeer/AGroupOnStage/issues)
+
+**InFlightFlagSwitcher**: [Forum](http://forum.kerbalspaceprogram.com/threads/127902), [GitHub](https://github.com/iPeer/InFlightFlagSwitcher/issues)
 
 ***
 
 
-* **Make sure you're running the latest version of AGroupOnStage**. Seriously, if your version is outdated, the issue may have already been fixed. You can get the latest release from [here](https://github.com/iPeer/AGroupOnStage/releases/latest). If you're testing a pre-release build, you can ignore this part :smile: 
+* **Make sure you're running the latest version of the mod**. Seriously, if your version is outdated, the issue may have already been fixed. If you're testing a pre-release build, you can ignore this part :smile: 
 
-* CKAN. As an extension to the point above, I cannot accept bug reports from users running the CKAN "version" of AGOS; there's just too many variables. See if you can reproduce the issue on the standalone version of AGOS. If you can, feel free to report the issue.
+* CKAN. As an extension to the point above, I cannot accept bug reports from users running the CKAN "version" of a mod; there's just too many variables. See if you can reproduce the issue on the standalone version of the mod. If you can, feel free to report the issue.
 
-* Logs. **I need logs to be able to do anything at all (pretty much)**. I need to know what AGroupOnStage is doing, what the game is doing and what any other mods you may have installed are doing. It may not seem like it, but logs help MASSIVELY. Reporting an issue without a log will end up with me just asking you for a log, so save us both the time and submit it with the report.
+* Logs. **Your bug report will essentially be ignored if you don't supply a log. I'm not psychic.** I need to know what the mod is doing, what the game is doing and what any other mods you may have installed are doing. It may not seem like it, but logs help MASSIVELY. Reporting an issue without a log will end up with me just asking you for a log, so save us both the time and submit it with the report.
 
 * * Your KSP log file is located within the `KSP_Data` folder of your Kerbal Space Program installation in a file called `output.log`. Where your KSP installation folder is will depend on your installation method. As an example, if you use Steam the file will be located at `C:\Program Files\Steam\SteamApps\common\Kerbal Space program\KSP_Data` on 32-bit systems or `C:\Program Files (x86)\Steam\SteamApps\common\Kerbal Space program\KSP_Data` on 64-bit.
 
