@@ -27,5 +27,14 @@ TacosAllDayErrDay | Boolean | Force AGOS to always use the alternate 'shimmyTaco
 AGOSGroupsLast | Boolean | Tell AGOS if AGOS's custom groups (Toggle Fine Controls, throttle control, etc.) should be listed AFTER stock groups | False | 2.0.9
 EnableDebugOptions | Boolean | Enabled AGOS' debug options. Here be dragons: This could break your game, use at your own risk. | False | 2.0.9
 DEBUGForceSpecialOccasion | Boolean | [DEBUG OPTION] Force AGOS to fire special occasion code | False | 2.0.9
+LogControlLocks | Boolean | Should AGOS print when it apples or removes a control lock to the game? | False | 2.0.10
+DisplaySpecialOccasions<sup>2</sup> | Boolean | Switch the display of special occasions in the main AGOS GUI on or off | False | 2.0.10
+ShowUndoWarning | Boolean | Show a warning about AGOS not supporting the undo or redo operations properly when the player Un/Redos? | True | 2.0.10
+LockRemovalDelay | Double | How long to wait, in milliseconds, before disabling the control locks after all AGOS related GUIs are closed. Helps prevent "close button click-through" | 250 | 2.0.10
+TacoButtonChance | Integer | What are the odds of AGOS using the Taco button icon instead of the standard one? One in _N_ chance, where _N_ is the value of this setting | 5 | 2.0.10
+FineControlsEEChance | Integer | What are the odds of the fine controls easter egg firing? One in _N_ chance, where _N_ is the value of this setting. | 10 | 2.0.10
+UnloadUnusedAssets | Boolean | If True, AGOS will attempt to unload (AGOS related) textures from memory that don't need to be there | True | 2.0.10
+EnableEngineersReportHook | Boolean | Should AGOS display some basic information in the Engineer's Report GUI in the Editor? | True | 2.0.10
 
 1. This setting was present in 2.0.8 and defaulted to True. Users who ran 2.0.8 and updated to 2.0.9 or later will find that this setting is True and not the intended default of False.
+2. This only changes the behaviour of the main GUI. The **stock** toolbar button will use the "celebration" texture regardless of this setting.
