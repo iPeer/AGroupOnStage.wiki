@@ -27,7 +27,7 @@ TacosAllDayErrDay | Boolean | Force AGOS to always use the alternate 'shimmyTaco
 AGOSGroupsLast | Boolean | Tell AGOS if AGOS's custom groups (Toggle Fine Controls, throttle control, etc.) should be listed AFTER stock groups | False | 2.0.9
 EnableDebugOptions | Boolean | Enabled AGOS' debug options. Here be dragons: This could break your game, use at your own risk. | False | 2.0.9
 DEBUGForceSpecialOccasion | Boolean | [DEBUG OPTION] Force AGOS to fire special occasion code | False | 2.0.9
-LogControlLocks | Boolean | Should AGOS print when it apples or removes a control lock to the game? | False | 2.0.10
+LogControlLocks | Boolean | Should AGOS print when it applies or removes a control lock to the game? | False | 2.0.10
 DisplaySpecialOccasions<sup>2</sup> | Boolean | Switch the display of special occasions in the main AGOS GUI on or off | False | 2.0.10
 ShowUndoWarning | Boolean | Show a warning about AGOS not supporting the undo or redo operations properly when the player Un/Redos? | True | 2.0.10
 LockRemovalDelay | Double | How long to wait, in milliseconds, before disabling the control locks after all AGOS related GUIs are closed. Helps prevent "close button click-through" | 250 | 2.0.10
