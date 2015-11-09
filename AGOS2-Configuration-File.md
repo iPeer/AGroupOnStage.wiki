@@ -35,6 +35,12 @@ TacoButtonChance | Integer | What are the odds of AGOS using the Taco button ico
 FineControlsEEChance | Integer | What are the odds of the fine controls easter egg firing? One in _N_ chance, where _N_ is the value of this setting. | 10 | 2.0.10
 UnloadUnusedAssets | Boolean | If True, AGOS will attempt to unload (AGOS related) textures from memory that don't need to be there | True | 2.0.10
 EnableEngineersReportHook | Boolean | Should AGOS display some basic information in the Engineer's Report GUI in the Editor? | True | 2.0.10
+RestrictGUIToScreen | Boolean | Prevents AGOS's main GUI from being dragged off the screen | True | 2.0.12
+DebugMenuShortcut | Boolean | Allows the user to use ModKey+A to open AGOS's debug window (ModKey defaults to Alt on Windows) | False | 2.0.12
+PartPickerColour-R | Byte | The Red value for the highlight colour used by part picker mode | 255 | 2.0.12
+PartPickerColour-G | Byte | The Green value for the highlight colour used by part picker mode | 2 | 2.0.12
+PartPickerColour-B | Byte | The Blue value for the highlight colour used by part picker mode | 141 | 2.0.12
+HappyLittleTrees | Boolean | Always gives AGOS's menu button a stylish hair-do. | False | 2.0.12
 
 1. This setting was present in 2.0.8 and defaulted to True. Users who ran 2.0.8 and updated to 2.0.9 or later will find that this setting is True and not the intended default of False.
 2. This only changes the behaviour of the main GUI. The **stock** toolbar button will use the "celebration" texture regardless of this setting.
